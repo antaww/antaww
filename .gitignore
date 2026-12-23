@@ -1,0 +1,4 @@
+# Local tooling that generates the SVGs
+assets/build.py
+assets/art/
+assets/.fonts/
